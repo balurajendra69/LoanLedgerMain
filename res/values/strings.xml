@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Loan Ledger</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="add_transaction">Add Transaction</string>
+    <string name="search_contacts">Search contacts…</string>
+    <string name="no_contacts">No Contacts Yet</string>
+    <string name="no_contacts_subtitle">Add your first contact to start tracking loans</string>
+    <string name="no_transactions">No Transactions</string>
+    <string name="financial_overview">Financial Overview</string>
+    <string name="delete_contact_title">Delete Contact?</string>
+    <string name="delete_contact_message">This will permanently delete %1$s and all their transactions.</string>
+    <string name="delete_transaction_title">Delete Transaction?</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="undo">Undo</string>
+    <string name="contact_added">Contact added</string>
+    <string name="contact_deleted">%1$s deleted</string>
+    <string name="transaction_added">Transaction added</string>
+    <string name="transaction_deleted">Transaction deleted</string>
+    <string name="duplicate_contact">Contact already exists</string>
+    <string name="your_contacts">Your Contacts</string>
+    <string name="search_results">Search Results</string>
+    <string name="transactions">Transactions</string>
+    <string name="lent">Lent</string>
+    <string name="borrowed">Borrowed</string>
+    <string name="i_lent">I Lent</string>
+    <string name="i_borrowed">I Borrowed</string>
+    <string name="amount">Amount</string>
+    <string name="note_optional">Note (optional)</string>
+    <string name="select_date">Select Date</string>
+    <string name="name_required">Name is required</string>
+    <string name="name">Name</string>
+    <string name="phone_number">Phone Number</string>
+</resources>
